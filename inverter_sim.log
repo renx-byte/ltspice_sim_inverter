@@ -1,6 +1,6 @@
 LTspice 26.1.1 for Windows
 Circuit: C:\Users\shaha\Desktop\Hammerhead_Inverter_LTspice\inverter_sim.net
-Start Time: Wed Dec  2 19:21:31 2026
+Start Time: Thu Dec  3 19:33:02 2026
 solver = Normal
 Maximum thread count: 12
 tnom = 27
@@ -14,9 +14,9 @@ Direct Newton iteration failed to find operating point.
 Starting Gmin stepping
 Gmin stepping succeeded in finding the operating point.
 
-Changing Tseed to 5e-12
-Total elapsed time: 2.142 seconds.
-Total iterations: 59036
+Warning: Simulation tolerance relaxed to achieve convergence from 4.9098065121902598e-05 to 4.9098065121903600e-05 seconds.
+Total elapsed time: 2.216 seconds.
+Total iterations: 59311
 
 Files loaded:
 C:\Users\shaha\Desktop\Hammerhead_Inverter_LTspice\inverter_sim.net
